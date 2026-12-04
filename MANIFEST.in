@@ -1,0 +1,12 @@
+include LICENSE
+include HISTORY.md
+include Containerfile
+include robotics_visualisation/media/*
+graft tests
+graft robotics_visualisation
+
+include README.md requirements.txt requirements-test.txt
+recursive-include schemas *.proto *.py LICENSE README.md
+
+include THIRD_PARTY_NOTICES.md
+recursive-include licenses *.txt
